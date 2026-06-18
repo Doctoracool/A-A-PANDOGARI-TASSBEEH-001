@@ -5,13 +5,13 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: green;
+    background-color:#0f3d1e;
     margin: 0;
 }
 
 .counter-container {
     text-align: center;
-    background: white;
+    background:#e6f4ea;
     padding: 2rem;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0,0,0,0,1);
